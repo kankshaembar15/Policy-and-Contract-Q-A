@@ -1,0 +1,8 @@
+EXAMPLE SOFTWARE SERVICES CONTRACT (SYNTHETIC DEMONSTRATION DATA)
+This fictional agreement is made between Example Vendor and Example Client.
+The subscription term is 12 months from the effective date.
+The client must pay invoices within 30 calendar days of receipt.
+The vendor must provide email support Monday through Friday, 9:00 AM to 5:00 PM.
+Either party may terminate for material breach if the breach remains uncured for 30 days after written notice.
+The vendor must notify the client of a confirmed security incident within 72 hours of confirmation.
+The agreement is governed by the laws of Karnataka, India.
