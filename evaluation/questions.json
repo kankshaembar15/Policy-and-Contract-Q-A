@@ -1,0 +1,77 @@
+[
+  {
+    "id": 1,
+    "question": "How many annual leave days do employees receive?",
+    "answerable": true
+  },
+  {
+    "id": 2,
+    "question": "How early must employees submit leave requests?",
+    "answerable": true
+  },
+  {
+    "id": 3,
+    "question": "How soon should managers decide leave requests?",
+    "answerable": true
+  },
+  {
+    "id": 4,
+    "question": "How many unused leave days carry over?",
+    "answerable": true
+  },
+  {
+    "id": 5,
+    "question": "How many sick leave days are provided?",
+    "answerable": true
+  },
+  {
+    "id": 6,
+    "question": "How many remote work days are permitted?",
+    "answerable": true
+  },
+  {
+    "id": 7,
+    "question": "What is the subscription term?",
+    "answerable": true
+  },
+  {
+    "id": 8,
+    "question": "How soon must the client pay invoices?",
+    "answerable": true
+  },
+  {
+    "id": 9,
+    "question": "When is vendor email support available?",
+    "answerable": true
+  },
+  {
+    "id": 10,
+    "question": "When must the vendor notify about a security incident?",
+    "answerable": true
+  },
+  {
+    "id": 11,
+    "question": "What is the company's annual revenue?",
+    "answerable": false
+  },
+  {
+    "id": 12,
+    "question": "Who won the 2022 FIFA World Cup?",
+    "answerable": false
+  },
+  {
+    "id": 13,
+    "question": "What is the current weather in Bengaluru?",
+    "answerable": false
+  },
+  {
+    "id": 14,
+    "question": "What is the employee CEO's birthday?",
+    "answerable": false
+  },
+  {
+    "id": 15,
+    "question": "What is the vendor's stock price?",
+    "answerable": false
+  }
+]
