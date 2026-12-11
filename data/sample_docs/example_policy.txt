@@ -1,0 +1,10 @@
+EXAMPLE EMPLOYEE LEAVE POLICY (SYNTHETIC DEMONSTRATION DATA)
+This example is fictional, not a real employer policy.
+Employees receive 18 paid annual leave days per calendar year.
+Leave requests must be submitted through the HR portal at least 7 calendar days in advance.
+Managers should approve or reject leave requests within 3 business days.
+Unused annual leave may carry over up to 5 days into the next calendar year.
+Sick leave is 8 days per calendar year.
+Employees must notify their manager as soon as practical when taking sick leave.
+Remote work is permitted up to 2 days per week with manager approval.
+Employees are expected to protect confidential company and customer information.
